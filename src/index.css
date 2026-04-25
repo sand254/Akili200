@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-serif: "Georgia", serif;
+
+  --color-terracotta: #A65D3D;
+  --color-sage: #7D8E7B;
+  --color-cream: #FAF7F2;
+  --color-sand: #E6D5B8;
+  --color-ink: #2C2C2C;
+  --color-wood: #4A3728;
+
+  --color-primary: var(--color-terracotta);
+  --color-primary-foreground: var(--color-cream);
+  
+  --color-sidebar: var(--color-wood);
+  --color-sidebar-foreground: #B5A69D;
+  --color-sidebar-active: var(--color-terracotta);
+  
+  --color-card-blue: #E2ECF1;
+  --color-card-gold: var(--color-sand);
+  --color-card-green: var(--color-sage);
+  --color-card-red: var(--color-terracotta);
+}
